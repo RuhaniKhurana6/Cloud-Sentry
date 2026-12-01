@@ -6,12 +6,26 @@ venv/
 __pycache__/
 *.py[cod]
 *$py.class
+.pytest_cache/
 
-# Local runtime audit logs
+# Runtime simulator state (created from data/seed/ on first run)
+data/users.json
+data/objects.json
 data/audit_logs.json
+data/*.corrupt-*.json
+data/.*.tmp
 
 # OS / IDE files
 .DS_Store
 Thumbs.db
 .vscode/
 .idea/
+
+# Streamlit secrets (admin password)
+.streamlit/secrets.toml
+
+# Uploaded file contents
+data/storage/
+
+# Cloud demo data (recreated by run_cloud_demo.py)
+data/cloud-demo/

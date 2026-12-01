@@ -1,0 +1,3 @@
+-r requirements.txt
+pytest>=8
+moto[s3]>=5.0    # emulates Amazon S3 in the test suite

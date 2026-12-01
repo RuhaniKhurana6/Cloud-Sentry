@@ -1,0 +1,127 @@
+[
+  {
+    "id": "OBJ001",
+    "name": "public_notice.txt",
+    "owner": "U001",
+    "sensitivity": "Public",
+    "policy": "public-read",
+    "allowed_roles": [],
+    "size_bytes": 221,
+    "created": "2026-09-01 09:00",
+    "modified": "2026-11-02 10:15",
+    "versioning": true
+  },
+  {
+    "id": "OBJ002",
+    "name": "company_policy.md",
+    "owner": "U001",
+    "sensitivity": "Internal",
+    "policy": "role-restricted",
+    "allowed_roles": [
+      "Admin",
+      "Manager",
+      "Employee"
+    ],
+    "size_bytes": 463,
+    "created": "2026-08-14 11:20",
+    "modified": "2026-10-20 16:05",
+    "versioning": true
+  },
+  {
+    "id": "OBJ003",
+    "name": "project_roadmap.md",
+    "owner": "U003",
+    "sensitivity": "Internal",
+    "policy": "role-restricted",
+    "allowed_roles": [
+      "Admin",
+      "Manager",
+      "Employee"
+    ],
+    "size_bytes": 268,
+    "created": "2026-10-03 14:00",
+    "modified": "2026-11-18 09:30",
+    "versioning": true
+  },
+  {
+    "id": "OBJ004",
+    "name": "financial_records.csv",
+    "owner": "U001",
+    "sensitivity": "Confidential",
+    "policy": "role-restricted",
+    "allowed_roles": [
+      "Admin",
+      "Manager"
+    ],
+    "size_bytes": 165,
+    "created": "2026-07-22 08:45",
+    "modified": "2026-11-25 17:40",
+    "versioning": false
+  },
+  {
+    "id": "OBJ005",
+    "name": "employee_records.csv",
+    "owner": "U001",
+    "sensitivity": "Confidential",
+    "policy": "role-restricted",
+    "allowed_roles": [
+      "Admin",
+      "Manager"
+    ],
+    "size_bytes": 387,
+    "created": "2026-06-30 10:10",
+    "modified": "2026-11-10 12:00",
+    "versioning": true
+  },
+  {
+    "id": "OBJ006",
+    "name": "salary_data.csv",
+    "owner": "U001",
+    "sensitivity": "Confidential",
+    "policy": "role-restricted",
+    "allowed_roles": [
+      "Admin",
+      "Manager"
+    ],
+    "size_bytes": 246,
+    "created": "2026-07-01 15:30",
+    "modified": "2026-11-28 18:20",
+    "versioning": true
+  },
+  {
+    "id": "OBJ007",
+    "name": "database_backup.sql",
+    "owner": "U001",
+    "sensitivity": "Restricted",
+    "policy": "private",
+    "allowed_roles": [],
+    "size_bytes": 379,
+    "created": "2026-11-29 02:00",
+    "modified": "2026-11-29 02:00",
+    "versioning": true
+  },
+  {
+    "id": "OBJ008",
+    "name": "student_records.csv",
+    "owner": "U001",
+    "sensitivity": "Restricted",
+    "policy": "private",
+    "allowed_roles": [],
+    "size_bytes": 365,
+    "created": "2026-05-12 13:00",
+    "modified": "2026-11-21 10:45",
+    "versioning": true
+  },
+  {
+    "id": "OBJ009",
+    "name": "board_meeting_minutes.md",
+    "owner": "U002",
+    "sensitivity": "Restricted",
+    "policy": "private",
+    "allowed_roles": [],
+    "size_bytes": 262,
+    "created": "2026-11-15 18:00",
+    "modified": "2026-11-15 18:00",
+    "versioning": true
+  }
+]

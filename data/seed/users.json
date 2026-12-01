@@ -1,0 +1,42 @@
+[
+  {
+    "id": "U001",
+    "name": "Alice",
+    "role": "Admin",
+    "department": "IT Security",
+    "status": "Active",
+    "password_hash": "pbkdf2_sha256$200000$b6323236b95677af17ecd434febf2364$40fc5549bd0954eff43d1ee8af84ce7f7dd2eff9cca1d9b43ead29785bc5e326"
+  },
+  {
+    "id": "U002",
+    "name": "Bob",
+    "role": "Manager",
+    "department": "Finance",
+    "status": "Active",
+    "password_hash": "pbkdf2_sha256$200000$d95b763582d583a83ce1254422f64ed5$514ff30bb6e88f98962796e718b8cd386ab28e7057c7aaa47ac387737b51a333"
+  },
+  {
+    "id": "U003",
+    "name": "Charlie",
+    "role": "Employee",
+    "department": "Engineering",
+    "status": "Active",
+    "password_hash": "pbkdf2_sha256$200000$6aab009d164095c80cc1c3c8f76bc57e$5638f9771388ab496bccce36494476d1980c52a1299b72bc501407bf4d9f0936"
+  },
+  {
+    "id": "U004",
+    "name": "David",
+    "role": "Guest",
+    "department": "External Contractor",
+    "status": "Active",
+    "password_hash": "pbkdf2_sha256$200000$baf9c74207366ef500da7583b390e50d$a7b6e34eebb8768d3c42d6f517478544c8e8fce59142da06c0396111af436e7f"
+  },
+  {
+    "id": "U005",
+    "name": "Eve",
+    "role": "Employee",
+    "department": "Marketing",
+    "status": "Suspended",
+    "password_hash": "pbkdf2_sha256$200000$10b20052c49cd1c51d4e25bb39358ff7$160dbc9094780d97a1f4c63ac28bb25df9cf707c6ed9d3e4330e94d224068599"
+  }
+]
